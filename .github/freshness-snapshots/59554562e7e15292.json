@@ -1,13 +1,9 @@
 {
   "url": "https://www.gesetze-bayern.de/Content/Document/BayBO",
-  "fingerprint": "f9e6ac0177f06e2e6c1dd49f484b40fef63393fdcef4515398a3e64c90af6634",
-  "lastChecked": "2026-10-25",
-  "lastChanged": "2026-10-25",
+  "fingerprint": "8cd0525df02a40e47aeec66f07a69623e03a6e869c74e37efb646fe581eb5625",
+  "lastChecked": "2026-11-01",
+  "lastChanged": "2026-11-01",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-07-19"
-    },
     {
       "status": "CHANGED",
       "date": "2026-07-26"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-10-25"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-01"
     }
   ]
 }

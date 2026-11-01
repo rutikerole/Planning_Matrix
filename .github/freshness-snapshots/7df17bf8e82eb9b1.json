@@ -1,13 +1,9 @@
 {
   "url": "https://www.byak.de/",
-  "fingerprint": "c870e905f59b8044ad5e7521e7c1770796813fb12e11126faef52bed8a6d9272",
-  "lastChecked": "2026-10-25",
-  "lastChanged": "2026-10-25",
+  "fingerprint": "ec6ec4b735fca1a84db4be062c72d9472af761661672efdfd5db3e21975a03a1",
+  "lastChecked": "2026-11-01",
+  "lastChanged": "2026-11-01",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-09"
-    },
     {
       "status": "CHANGED",
       "date": "2026-08-16"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-10-25"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-01"
     }
   ]
 }
