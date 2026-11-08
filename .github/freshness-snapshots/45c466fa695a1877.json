@@ -1,13 +1,9 @@
 {
   "url": "https://www.bafa.de/DE/Energie/Energieberatung/Energieberatung_Wohngebaeude/energieberatung_wohngebaeude_node.html",
-  "fingerprint": "c76eab1c9b9b846a46a88022f497d2d9bfcaf8a782abef8f0b74f7c119ed2cf7",
-  "lastChecked": "2026-11-01",
-  "lastChanged": "2026-11-01",
+  "fingerprint": "0bcd1c3445175bc152e9a014556cc33ca702bca068d1ad5caa86d9d9ec4a4849",
+  "lastChecked": "2026-11-08",
+  "lastChanged": "2026-11-08",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-16"
-    },
     {
       "status": "CHANGED",
       "date": "2026-08-23"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-01"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-08"
     }
   ]
 }
