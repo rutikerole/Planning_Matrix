@@ -1,13 +1,9 @@
 {
   "url": "https://www.blfd.bayern.de/",
-  "fingerprint": "f34782b54352c8aee4d6ab165892996a3b5178acdec300a9df821fd8eaed3c69",
-  "lastChecked": "2026-11-08",
-  "lastChanged": "2026-11-08",
+  "fingerprint": "5702e7ea1ef0acb0b57ad3feeff75ae61b3dfdb540b6b2a9e8e1a3cf9dab1061",
+  "lastChecked": "2026-11-15",
+  "lastChanged": "2026-11-15",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-23"
-    },
     {
       "status": "CHANGED",
       "date": "2026-08-30"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-08"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-15"
     }
   ]
 }

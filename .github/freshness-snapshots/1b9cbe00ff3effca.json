@@ -1,13 +1,9 @@
 {
   "url": "https://www.byak.de/planen-und-bauen/architektensuche/architekten-innen-und-landschaftsarchitekten-sowie-stadtplaner.html",
-  "fingerprint": "ee87d624267a219c167a8713c8dd6f250b1ca5f433cce3165d7a711a840b3e39",
-  "lastChecked": "2026-11-08",
-  "lastChanged": "2026-11-08",
+  "fingerprint": "ae22ec519954ce01498167522de9bda52d7387ffde412f454940276faf7ead38",
+  "lastChecked": "2026-11-15",
+  "lastChanged": "2026-11-15",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-23"
-    },
     {
       "status": "CHANGED",
       "date": "2026-08-30"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-08"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-15"
     }
   ]
 }

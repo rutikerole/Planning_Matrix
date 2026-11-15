@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/amt/37761",
-  "fingerprint": "3866134c983313da7a29cd2ec12f05b8540e1cb855e24bb3e378d9acad03f900",
-  "lastChecked": "2026-11-08",
-  "lastChanged": "2026-06-21",
+  "fingerprint": "8aa88992309b59a42840fe98e657ae9f50f205cce7b2283c9a7f63dc2a36c589",
+  "lastChecked": "2026-11-15",
+  "lastChanged": "2026-11-15",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-08-23"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-08-30"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-08"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-15"
     }
   ]
 }
