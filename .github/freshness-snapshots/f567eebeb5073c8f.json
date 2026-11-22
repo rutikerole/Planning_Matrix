@@ -1,13 +1,9 @@
 {
   "url": "https://www.bafa.de/DE/Energie/Energieberatung/energieberatung_node.html",
-  "fingerprint": "921be155fa005e6555ac8d8b333aa71ad9f57046daa641f0e2206eec7ed862c5",
-  "lastChecked": "2026-11-15",
-  "lastChanged": "2026-11-15",
+  "fingerprint": "21ef5d0a9c617a6a10991abb90a41297bf3a33832b7bbfa27759df218efb9f00",
+  "lastChecked": "2026-11-22",
+  "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-30"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-06"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-15"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-22"
     }
   ]
 }

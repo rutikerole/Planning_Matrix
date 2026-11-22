@@ -1,13 +1,9 @@
 {
   "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG",
-  "fingerprint": "e9b3415566e038324ec4fc1733321a5dbc9c4338ecb54f87a0033b215c2d953b",
-  "lastChecked": "2026-11-15",
-  "lastChanged": "2026-11-15",
+  "fingerprint": "98c46b057608777ba748bee4e5976457b71b0fe8220bab0a94389d7da9fe1c21",
+  "lastChecked": "2026-11-22",
+  "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-09"
-    },
     {
       "status": "CHANGED",
       "date": "2026-08-16"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-15"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-22"
     }
   ]
 }

@@ -1,13 +1,9 @@
 {
   "url": "https://www.adbv-muenchen.de/",
-  "fingerprint": "180ef0f92e763cb0a703b9a941adb1523ac00a12c49644d706b3b69e3e5f576e",
-  "lastChecked": "2026-11-15",
-  "lastChanged": "2026-11-08",
+  "fingerprint": "646863ab57fad220d64aecf798c7bff53fa63940c0521f38d9ca8a9787d85aed",
+  "lastChecked": "2026-11-22",
+  "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-30"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-06"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-15"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-22"
     }
   ]
 }

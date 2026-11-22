@@ -1,7 +1,7 @@
 {
   "url": "https://www.gesetze-im-internet.de/geg/",
   "fingerprint": "c8dab4a2c1c95ecea2ebb7c0a58d43584def90a9f46de34f3eec2e2af028a810",
-  "lastChecked": "2026-10-11",
+  "lastChecked": "2026-11-22",
   "lastChanged": "2026-10-11",
   "statusHistory": [
     {
@@ -23,6 +23,10 @@
     {
       "status": "CHANGED",
       "date": "2026-10-11"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-11-22"
     }
   ]
 }

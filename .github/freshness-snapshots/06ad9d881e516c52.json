@@ -1,13 +1,9 @@
 {
   "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_162000.pdf",
-  "fingerprint": "665c749246b4e3e167a3c0177a5cca360939261ee43dbf349bf6ca175001e720",
-  "lastChecked": "2026-11-15",
-  "lastChanged": "2026-11-15",
+  "fingerprint": "906c14f65528029c96560a32a813dd57786b57fcd2c9291dd51af8a49500bdb4",
+  "lastChecked": "2026-11-22",
+  "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-30"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-06"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-15"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-22"
     }
   ]
 }

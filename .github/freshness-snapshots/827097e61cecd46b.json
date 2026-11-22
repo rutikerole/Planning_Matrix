@@ -1,13 +1,9 @@
 {
   "url": "https://www.adbv-erlangen.de/",
-  "fingerprint": "d2f16f7e828c3edb27a8e63a79bd30a1dc32e083efcfdf592b18636733417af1",
-  "lastChecked": "2026-11-15",
-  "lastChanged": "2026-11-08",
+  "fingerprint": "e6bdcd56240a9a82e82cb25c0351cb5e11c27a6a1c6feae9ea95abc00f2a9881",
+  "lastChecked": "2026-11-22",
+  "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-08-30"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-06"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-15"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-22"
     }
   ]
 }
