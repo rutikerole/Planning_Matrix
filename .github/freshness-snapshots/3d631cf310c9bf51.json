@@ -1,13 +1,9 @@
 {
   "url": "https://www.ib-georgisis.de/",
-  "fingerprint": "77dec2502f628e45d5e002ffcb0b9e5d2785bd1d8bbd5ae3ddaf1715d117713f",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-11-22",
+  "fingerprint": "162f0b78bcda85764d40fb48b76a030a8589c28ca72acc3312e89c842b43fffd",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

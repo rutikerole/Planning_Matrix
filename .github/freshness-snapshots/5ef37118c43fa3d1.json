@@ -1,13 +1,9 @@
 {
   "url": "https://www.bayernportal.de/dokumente/behoerde/85554490229",
-  "fingerprint": "e7f7ed41a47a9e7da3ad779fe8620ce0a018d5e335da3e492aac3d5e1aea2ef1",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-11-22",
+  "fingerprint": "7bc169a758686fb6c3aea5ae7aaa9264460ec0e1cc20eb5aae5e69110558172a",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

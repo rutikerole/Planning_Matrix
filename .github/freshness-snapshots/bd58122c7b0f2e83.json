@@ -1,13 +1,9 @@
 {
   "url": "https://www.stmb.bayern.de/buw/baurechtundtechnik/bautechnik/pruefsachverstaendige/index.php",
   "fingerprint": "b4ab92d83eb9e3efd68b8a3ec8d415a8326408d06e3fa3dd4f89b6e0d3846209",
-  "lastChecked": "2026-11-22",
+  "lastChecked": "2026-11-29",
   "lastChanged": "2026-11-01",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

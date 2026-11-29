@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/bebauungsplaene_im_verfahren",
-  "fingerprint": "4471ad2fd52556fdbe4ec4c323fc514d77d50ef79ec7cf47fb4679d50dca5532",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-11-01",
+  "fingerprint": "caec9b2ffee8f81f3b8e36af16324d5a18be1dac45a3702ae299d2b7af5bdc74",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

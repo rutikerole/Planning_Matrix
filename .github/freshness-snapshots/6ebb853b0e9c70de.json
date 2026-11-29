@@ -1,13 +1,9 @@
 {
   "url": "https://energieberater-franken.de/energieberater-erlangen/",
   "fingerprint": "8f09cf4809d36a0592af1eb8fef42bc1720bb361d7ce74105eff8bd94dae4077",
-  "lastChecked": "2026-11-22",
+  "lastChecked": "2026-11-29",
   "lastChanged": "2026-11-22",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

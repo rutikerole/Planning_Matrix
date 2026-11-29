@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/entwaesserungssatzung",
-  "fingerprint": "c7fe91868d0c0a5c67e6eeadc8f1b3a39fb393f5ecd7909629a6c192db66181e",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-06-21",
+  "fingerprint": "e8868a248e01585f648e3e01b97233864ec506619dd9a51c84ae2afd3e589efe",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

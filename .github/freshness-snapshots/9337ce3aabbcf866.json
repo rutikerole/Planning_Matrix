@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/infos/baumschutzverordnung.html",
-  "fingerprint": "c82a2ab91652110048a776bb9452a8cedadacd7ec5ec49246b93ecc5af09bc5b",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-11-01",
+  "fingerprint": "ea64ac658ffa757362ddae0c390d1457bec991e7158a5338f3d0dd67c372d459",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

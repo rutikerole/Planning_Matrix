@@ -1,13 +1,9 @@
 {
   "url": "https://www.bayernportal.de/dokumente/leistung/805089842458",
-  "fingerprint": "7b425ace09e23a8112938f231ad4fbb4c9526dd2ea2fe0a0a2be8371729354e0",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-09-20",
+  "fingerprint": "b7970b71ba5e7c4a022ef42487c33e718c8074d62f1bfbd18e83491df92ea19c",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

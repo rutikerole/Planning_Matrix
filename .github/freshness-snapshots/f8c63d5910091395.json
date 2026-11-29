@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/bauaufsicht-informationen",
-  "fingerprint": "dcb2c6695f611bc8dd1162e30aeaf85b97cfc265ba02a8a6937e0deda5f4c6f7",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-07-19",
+  "fingerprint": "447c4988bcc6300f34ed8e3f5709d569714e281314eb440cf2fe5b70493cccf8",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

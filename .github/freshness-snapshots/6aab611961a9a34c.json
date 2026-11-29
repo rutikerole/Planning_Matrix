@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/amt/304453",
-  "fingerprint": "76bc13bc0702599b80ef1275a0e89fd61a91f5d1436065d39adce9e25d391580",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-06-21",
+  "fingerprint": "d276ec3a3f68e3143f2cb57b9013a6618422a2385c9cbebb85fbdde4f2efc139",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

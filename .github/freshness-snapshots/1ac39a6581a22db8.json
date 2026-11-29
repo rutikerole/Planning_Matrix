@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/infos/rechtsverbindliche-bebauungsplaene.html",
-  "fingerprint": "05bce3ccb9b3df200c4a6af08f21767ab7720041a592b3d1b71b2149f578bb11",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-10-25",
+  "fingerprint": "e2b1b8fec6070b1756d138aa747c223dbd2ff4e485fa5be4a32fd02f19e448fa",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }

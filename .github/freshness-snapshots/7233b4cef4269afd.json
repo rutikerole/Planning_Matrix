@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/stellplatzsatzung",
-  "fingerprint": "16bc82e677dc7941c55b588945e85d2573a76b713335d687187380ab46e808be",
-  "lastChecked": "2026-11-22",
-  "lastChanged": "2026-06-21",
+  "fingerprint": "8ff0f7ac62411ef9319135516a9172b2ba5fb733a542840974fb913e47e7b97c",
+  "lastChecked": "2026-11-29",
+  "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-06"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-13"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-11-22"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-11-29"
     }
   ]
 }
