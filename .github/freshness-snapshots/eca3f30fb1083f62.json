@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/themenseite/aktiv/bauen",
-  "fingerprint": "7a9e779df9a50d698521c442ee4c4c8f538ad4e827895391f9fee48340276db9",
-  "lastChecked": "2026-11-29",
-  "lastChanged": "2026-11-29",
+  "fingerprint": "c1b735179a706038e91a7f812e6131b726b72ca5d54941ec6c608610c98440a7",
+  "lastChecked": "2026-12-06",
+  "lastChanged": "2026-12-06",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-13"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-20"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-29"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-06"
     }
   ]
 }

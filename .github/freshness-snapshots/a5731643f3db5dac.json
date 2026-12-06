@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/rathaus/stadtrecht/alphabetisch.html",
   "fingerprint": "41a31db89c5e19d139191d9880b9f693f47cd12245a1a03160d834dad6c826e4",
-  "lastChecked": "2026-11-29",
+  "lastChecked": "2026-12-06",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-13"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-20"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-29"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-06"
     }
   ]
 }

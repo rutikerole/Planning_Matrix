@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/infos/werbeanlagen.html",
   "fingerprint": "71519b49570d4134f616f97a10568ef9df520cf9a07c00531bbef2a12bba7b10",
-  "lastChecked": "2026-11-29",
+  "lastChecked": "2026-12-06",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-13"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-20"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-11-29"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-06"
     }
   ]
 }
