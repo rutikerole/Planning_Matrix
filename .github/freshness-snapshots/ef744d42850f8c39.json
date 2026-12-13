@@ -1,13 +1,9 @@
 {
   "url": "https://www.erlangen.de/",
-  "fingerprint": "912f6ddfd73e7c13645339f9c5c7c2c0fd2bda10040a7222968dea2340fff52c",
-  "lastChecked": "2026-12-06",
-  "lastChanged": "2026-12-06",
+  "fingerprint": "9764454f907340d6888f52a95aeb68977f1bc48d1be5ae0315e971d8d32705a1",
+  "lastChecked": "2026-12-13",
+  "lastChanged": "2026-12-13",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "CHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-13"
     }
   ]
 }

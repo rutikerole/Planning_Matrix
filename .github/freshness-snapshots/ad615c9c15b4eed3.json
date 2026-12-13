@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/rathaus/stadtrecht.html",
   "fingerprint": "bb19914f6202118f96b76b7788281909e97d30261acfd2fc46fc61d0cf70fe9b",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-13",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-13"
     }
   ]
 }

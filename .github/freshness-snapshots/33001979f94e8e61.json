@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/service/1839",
-  "fingerprint": "45822d3fa8981d6b628d52d4143bd040e21721b66e5123e19ef0ea4fd81c70d9",
-  "lastChecked": "2026-12-06",
-  "lastChanged": "2026-11-29",
+  "fingerprint": "b0f423a206d2a4a4581d4b7174054ac659b6b9e61d814d67fcaa019fa6fc5d3c",
+  "lastChecked": "2026-12-13",
+  "lastChanged": "2026-12-13",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-13"
     }
   ]
 }

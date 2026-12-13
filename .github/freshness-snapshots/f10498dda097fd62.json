@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/infos/freiflaechengestaltung-in-muenchen.html",
   "fingerprint": "f05e21916055a4d2dc697a6f261cb5d3febf1b8c1e35444d32b1037c6fc70488",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-13",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-13"
     }
   ]
 }

@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/zentrale-planannahme",
   "fingerprint": "fa211e19adac509809ec1810db1f1ba0be823827e0d858f08c55269d0f3c5d10",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-13",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-13"
     }
   ]
 }

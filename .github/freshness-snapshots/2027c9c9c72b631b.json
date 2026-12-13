@@ -1,13 +1,9 @@
 {
   "url": "https://erlangen.de/aktuelles/erhaltungssatzung-burgberg",
   "fingerprint": "6fed260152e5c2dc5952e35b863e7d1ef95440619c4e145f354ad849ddbbaaa5",
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-13",
   "lastChanged": "2026-11-29",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-20"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-09-27"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-06"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-13"
     }
   ]
 }
