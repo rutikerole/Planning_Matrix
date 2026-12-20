@@ -1,13 +1,9 @@
 {
   "url": "https://www.bayika.de/",
-  "fingerprint": "9cb7b98700175e581fe0d61027532d7ad11abba70baac406d63203d876ecf833",
-  "lastChecked": "2026-12-13",
-  "lastChanged": "2026-12-13",
+  "fingerprint": "3cc7583d09462ae70e6b273daabb82a12668eb8f089e6d78f0705f89e62ea983",
+  "lastChecked": "2026-12-20",
+  "lastChanged": "2026-12-20",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-27"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-04"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-13"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-20"
     }
   ]
 }

@@ -1,13 +1,9 @@
 {
   "url": "https://www.bayika.de/de/ingenieursuche/",
-  "fingerprint": "41f43bb5c8e0427efff0b4a26f7df20441ef2c21339afcefcb7e7ff54ed0c648",
-  "lastChecked": "2026-12-13",
-  "lastChanged": "2026-12-13",
+  "fingerprint": "4e2db25148c982d4e01ecf9abae271fb217ee24fb7f88719f36b2b596af5463e",
+  "lastChecked": "2026-12-20",
+  "lastChanged": "2026-12-20",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-09-27"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-04"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-13"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-20"
     }
   ]
 }

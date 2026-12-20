@@ -1,13 +1,9 @@
 {
   "url": "https://geoportal.bayern.de/bauleitplanungsportal/",
-  "fingerprint": "34525b4a26d8cbd039b66f5964b1511ba0e13d426affb0e7fb82d1391ab8c2da",
-  "lastChecked": "2026-12-13",
-  "lastChanged": "2026-11-08",
+  "fingerprint": "5aa49b7fb1ded531e3585ee8756831f8af68130936284214320188242456783c",
+  "lastChecked": "2026-12-20",
+  "lastChanged": "2026-12-20",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-27"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-10-04"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-13"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-20"
     }
   ]
 }

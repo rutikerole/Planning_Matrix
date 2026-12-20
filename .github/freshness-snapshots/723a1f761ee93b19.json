@@ -1,13 +1,9 @@
 {
   "url": "https://opendata.muenchen.de/",
-  "fingerprint": "06a5631416703e944b1cb07cf439beb3c800676686d696f26908227ec0bc6455",
-  "lastChecked": "2026-12-13",
-  "lastChanged": "2026-12-13",
+  "fingerprint": "c6d0c797effcd0fa2165c633d36080a53fd80fcb66b08bfa01c5f1421eb3c12d",
+  "lastChecked": "2026-12-20",
+  "lastChanged": "2026-12-20",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-09-27"
-    },
     {
       "status": "UNCHANGED",
       "date": "2026-10-04"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-13"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-20"
     }
   ]
 }
