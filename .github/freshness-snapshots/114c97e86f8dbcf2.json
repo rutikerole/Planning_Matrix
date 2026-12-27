@@ -1,13 +1,9 @@
 {
   "url": "https://www.energie-effizienz-experten.de/",
-  "fingerprint": "e7afc47e76e7b7da0f9406bf196449ec5fd56335cd5d6a88144bf3ac32867dca",
-  "lastChecked": "2026-12-20",
-  "lastChanged": "2026-12-20",
+  "fingerprint": "161e4157b73eaf08f6f96c28c4eb8e675e08a70956cd9fecfc98477c983a8153",
+  "lastChecked": "2026-12-27",
+  "lastChanged": "2026-12-27",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-10-04"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-11"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-20"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-27"
     }
   ]
 }

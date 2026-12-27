@@ -1,13 +1,9 @@
 {
   "url": "https://www.bayika.de/de/mitgliedschaft-und-listen/listeneintragung/",
-  "fingerprint": "807407a02462d01bff463d3d0364490aab44331631bf1e7c9a6fbb426ecb5988",
-  "lastChecked": "2026-12-20",
-  "lastChanged": "2026-12-20",
+  "fingerprint": "4a7a451d81141bf91b6a13db28691132507773a8b905736f5e9f0854dd6ce97a",
+  "lastChecked": "2026-12-27",
+  "lastChanged": "2026-12-27",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-10-04"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-11"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-20"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-27"
     }
   ]
 }

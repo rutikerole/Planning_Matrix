@@ -1,13 +1,9 @@
 {
   "url": "https://geoportal.muenchen.de/geoserver/plan/wms",
-  "fingerprint": "2cdd4a1f44f2d2effd4aeaa058d8f9ed2e385e2972434e4ce8cd65753d29e05e",
-  "lastChecked": "2026-12-20",
-  "lastChanged": "2026-12-20",
+  "fingerprint": "55104d4878922332411c0fd075d23749874e6a386d9e33f87d6924f15d146b77",
+  "lastChecked": "2026-12-27",
+  "lastChanged": "2026-12-27",
   "statusHistory": [
-    {
-      "status": "CHANGED",
-      "date": "2026-10-04"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-11"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-20"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-27"
     }
   ]
 }

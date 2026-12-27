@@ -1,13 +1,9 @@
 {
   "url": "https://stadt.muenchen.de/infos/auslegung-termine.html",
-  "fingerprint": "f4858ad0e5e29a38a8f1a65f0c989f0154f3b85e3b66809ae34dafb5954d615e",
-  "lastChecked": "2026-12-20",
-  "lastChanged": "2026-12-20",
+  "fingerprint": "1222383bd3fb458dc6acc559ffea0146c2b2e18bfcd7f8cd14828145b1d588b9",
+  "lastChecked": "2026-12-27",
+  "lastChanged": "2026-12-27",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-10-04"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-11"
@@ -51,6 +47,10 @@
     {
       "status": "CHANGED",
       "date": "2026-12-20"
+    },
+    {
+      "status": "CHANGED",
+      "date": "2026-12-27"
     }
   ]
 }

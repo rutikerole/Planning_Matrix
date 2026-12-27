@@ -1,13 +1,9 @@
 {
   "url": "https://www.byak.de/planen-und-bauen/architektensuche.html",
   "fingerprint": "955db4a1db16e5baaf7c11c4a8200c3161d034a7b54a611d5f6cece69f11ed31",
-  "lastChecked": "2026-12-20",
+  "lastChecked": "2026-12-27",
   "lastChanged": "2026-12-13",
   "statusHistory": [
-    {
-      "status": "UNCHANGED",
-      "date": "2026-10-04"
-    },
     {
       "status": "CHANGED",
       "date": "2026-10-11"
@@ -51,6 +47,10 @@
     {
       "status": "UNCHANGED",
       "date": "2026-12-20"
+    },
+    {
+      "status": "UNCHANGED",
+      "date": "2026-12-27"
     }
   ]
 }
